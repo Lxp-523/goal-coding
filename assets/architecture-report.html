@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{范围}} · 架构评审</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:64rem;padding:clamp(1rem,4vw,3rem);font:1rem/1.7 system-ui,sans-serif;color:#192c3c;background:#f5f7fa;overflow-wrap:anywhere}
+article,footer{background:white;border:1px solid #d5e0e6;border-radius:12px;padding:1.25rem;margin:1.2rem 0}h1,h2,h3,p{margin:0 0 .6rem}small,dt{color:#345669;font-weight:600}dd{margin:0 0 .7rem}
+.flows{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:1rem;margin:1rem 0}.flows section{padding:1rem;background:#f3f5fa;border-radius:8px}.flows section+section,footer{background:#e5f6f0;color:#124838}svg{max-width:100%;height:auto}
+@media print{body{background:white}article,footer{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header><small>{{日期}}</small><h1>{{范围}} · 架构评审</h1><p>{{覆盖范围与限制}}</p></header>
+<main>
+<article>
+<small>{{建议强度}}</small><h2>{{建议标题}}</h2>
+<p>{{问题及影响}}</p><p>{{位置与证据}}</p>
+<div class="flows">
+<section><h3>改动前</h3><p>{{当前调用关系}}</p></section>
+<section><h3>改动后</h3><p>{{建议调用关系}}</p></section>
+</div>
+<dl><dt>收益</dt><dd>{{收益}}</dd><dt>风险和决策冲突</dt><dd>{{风险和决策冲突}}</dd><dt>验证方法</dt><dd>{{验证方法}}</dd></dl>
+</article>
+</main>
+<footer><h2>优先建议</h2><p>{{首选项和理由}}</p></footer>
+</body>
+</html>
